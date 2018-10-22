@@ -7,3 +7,4 @@ Monday (22/10/18)
 - Signed up to Heroku, and connected to via local repo's
 - Shared steps on Trello
 - Added team details to the google doc
+- Started research on Heroku, Rails, Travis and Jenkins
