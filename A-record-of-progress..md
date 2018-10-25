@@ -10,21 +10,21 @@ Monday (22/10/18)
 - Connected Travis CI to Github
 - Connected Travis CI to Heroku
 - Started setup .travis.yml file in app (including encrypted Heroku key)
-- Laura and Ayo absent
+- Laura and Ayo unable to attend
 
 Tuesday (23/10/18)
 - Debrief Laura and Ayo
 - Devise setup and running
-- Debugged Travis CI
+- Debugged Travis CI (needed to add specific script to .travis.yml file)
 
 Wednesday (24/10/18)
-- Further debugging of Travis CI
+- Further debugging of Travis CI (issue with certification)
 - Deinstalled and re-installed Heroku and Travis CI. Now functioning
 - Sign in/Sign up/Log in functionality created
--Tom absent
+- Tom unable to attend
 
 Thursday (25/10/18)
 - Tests written (which tests?)
-- Debugging of Travis not deploying after branches have merged
+- Debugging of Travis not deploying after branches have merged (need to wait until build has completed before merging)
 - Debugged commits not being visible on master after merging
 - Issues with branches and merging resolved
