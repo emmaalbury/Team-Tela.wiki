@@ -28,3 +28,9 @@ Thursday (25/10/18)
 - Debugging of Travis not deploying after branches have merged (need to wait until build has completed before merging)
 - Debugged commits not being visible on master after merging
 - Issues with branches and merging resolved
+
+Thursday (26/10/18)
+- Refactored tests to use methods from helper file.
+- Added new lines to posts
+- Discussed git flow
+- Made plan of action for each pair
