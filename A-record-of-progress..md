@@ -36,10 +36,24 @@ Friday (26/10/18)
 - Made plan of action for each pair
 
 Monday (29/10/18)
+- Sieved through AWS documentation and youtube
+- Found that Elastic Beanstalk was the thing for us!
+- Set up a working AWS site
 
 Tuesday (30/10/18)
 - enabled deleting of posts (test, model, controller, view)
+- TDD nav bar on page
+- Included delete button
+- Understood controller specs
+- Import/export db from Heroku
 
 Wednesday (31/10/18)
+- Broke our AWS
+- Gained access to the AWS db
+- Rebuilt the AWS environment - fixing the AWS site
+- Lost partial info in AWS db - not to be found again
+- Lost access to our AWS db again
+- Went through our modifications one by one, making sure if the AWS site broke again we knew exactly with what.
+- Didn't break it again, only had to re-set the master password on DB instance and then add another security rule (rds-launch-wizard (sg-096873fc7545d3cc9))
 - enabled editing of posts (test, model, controller, view)
 - Setup CodeClimate
