@@ -29,8 +29,17 @@ Thursday (25/10/18)
 - Debugged commits not being visible on master after merging
 - Issues with branches and merging resolved
 
-Thursday (26/10/18)
+Friday (26/10/18)
 - Refactored tests to use methods from helper file.
 - Added new lines to posts
 - Discussed git flow
 - Made plan of action for each pair
+
+Monday (29/10/18)
+
+Tuesday (30/10/18)
+- enabled deleting of posts (test, model, controller, view)
+
+Wednesday (31/10/18)
+- enabled editing of posts (test, model, controller, view)
+- Setup CodeClimate
