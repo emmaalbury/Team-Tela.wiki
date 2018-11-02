@@ -39,6 +39,9 @@ Monday (29/10/18)
 - Sieved through AWS documentation and youtube
 - Found that Elastic Beanstalk was the thing for us!
 - Set up a working AWS site
+- Set up linting (RuboCop)
+- Set up test coverage (SimpleCov)
+- Wrote ReadME.md
 
 Tuesday (30/10/18)
 - enabled deleting of posts (test, model, controller, view)
@@ -57,3 +60,12 @@ Wednesday (31/10/18)
 - Didn't break it again, only had to re-set the master password on DB instance and then add another security rule (rds-launch-wizard (sg-096873fc7545d3cc9))
 - enabled editing of posts (test, model, controller, view)
 - Setup CodeClimate
+
+Thursday (1/11/18)
+- Implemented "Socialization" gem. Backend functionality working. Successfully saving to database.
+
+Friday (2/11/18)
+- Created show method and views
+- Attempted to get front-end functionality working with Socialization. 
+Stuck getting the like count to link to the "like" button. In retrospect I would not have used "Socialization,
+I would have created this functionality from scratch. 
